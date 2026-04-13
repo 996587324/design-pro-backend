@@ -1,0 +1,18 @@
+﻿################################################################################
+# 此 .gitignore 文件已由 Microsoft(R) Visual Studio 自动创建。
+################################################################################
+
+/calmadmin/.vs/calmadmin/DesignTimeBuild
+/calmadmin/.vs/calmadmin/FileContentIndex
+/calmadmin/.vs/calmadmin/v17
+/calmadmin/.vs/ProjectEvaluation
+/calmadmin/bin
+/calmadmin/obj
+/Interface/bin
+/Interface/obj
+/Model/bin
+/Model/obj
+/Service/bin
+/Service/obj
+/calmadmin/.vs/上传MES/FileContentIndex
+/calmadmin/.vs/上传MES/v17
